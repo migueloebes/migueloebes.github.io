@@ -1,0 +1,8 @@
+# Mantém as versões fixas das ações do GitHub atualizadas (com pull request para você revisar).
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5

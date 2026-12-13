@@ -1,0 +1,27 @@
+name: Dúvida
+description: Pergunte algo sobre o Catther-Doortable
+title: "[Dúvida] "
+labels: ["dúvida"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de perguntar, dê uma olhada nas perguntas frequentes do site.
+        **Não envie senhas, chaves nem dados pessoais.**
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Qual é a sua dúvida?
+      description: Conte o que você quer fazer e onde travou.
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Edição e versão que você usa (se já instalou)
+      placeholder: "Ex.: KDE Plasma, versão 1.0"
+  - type: textarea
+    id: pc
+    attributes:
+      label: Seu computador (se for sobre instalar ou iniciar)
+      description: Marca, modelo, processador, memória.

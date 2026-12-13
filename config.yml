@@ -1,0 +1,54 @@
+name: Relatar um erro
+description: Algo não funcionou como deveria
+title: "[Erro] "
+labels: ["erro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar. **Se for uma falha de segurança, não use este formulário**: use o link "Relatar uma falha de segurança" na página anterior.
+        Não envie senhas, chaves nem dados pessoais.
+  - type: textarea
+    id: o-que-aconteceu
+    attributes:
+      label: O que aconteceu?
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir o erro?
+      placeholder: |
+        1. Abri o...
+        2. Cliquei em...
+        3. Apareceu...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava que acontecesse?
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde aconteceu?
+      options:
+        - Site
+        - ISO (instalar ou iniciar pelo pendrive)
+        - Painel de Controle
+        - Boas-vindas
+        - Temas
+        - KLoja
+        - Outro
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão e edição
+      placeholder: "Ex.: KDE Plasma, apps 0.3.1"
+  - type: textarea
+    id: log
+    attributes:
+      label: Mensagens de erro (se houver)
+      render: shell

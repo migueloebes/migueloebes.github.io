@@ -1,0 +1,126 @@
+{
+  "sistema": {
+    "versao": "",
+    "edicoes": [
+      {
+        "id": "kde-estavel",
+        "nome": "KDE Plasma",
+        "base": "Debian 13 (estável)",
+        "recomendada": true,
+        "experimental": false,
+        "descricao": "O Plasma é o ambiente mais completo e personalizável. Inclui o Painel de Controle, o Boas-vindas, o Temas e a KLoja.",
+        "downloads": [
+          {
+            "arquitetura": "Intel ou AMD de 64 bits",
+            "disponivel": false,
+            "url": "",
+            "tamanho": "",
+            "sha256": "",
+            "arquivo": ""
+          }
+        ]
+      },
+      {
+        "id": "gnome-estavel",
+        "nome": "GNOME",
+        "base": "Debian 13 (estável)",
+        "recomendada": false,
+        "experimental": false,
+        "descricao": "O GNOME é um ambiente simples e direto, sobre a base estável do Debian.",
+        "downloads": [
+          {
+            "arquitetura": "Intel ou AMD de 64 bits",
+            "disponivel": false,
+            "url": "",
+            "tamanho": "",
+            "sha256": "",
+            "arquivo": ""
+          }
+        ]
+      },
+      {
+        "id": "kde-testing",
+        "nome": "KDE Plasma (testing)",
+        "base": "Debian testing",
+        "recomendada": false,
+        "experimental": true,
+        "descricao": "Para quem gosta de testar novidades. Usa o Debian testing e pode ter erros.",
+        "downloads": [
+          {
+            "arquitetura": "Intel ou AMD de 64 bits",
+            "disponivel": false,
+            "url": "",
+            "tamanho": "",
+            "sha256": "",
+            "arquivo": ""
+          }
+        ]
+      },
+      {
+        "id": "gnome-testing",
+        "nome": "GNOME (testing)",
+        "base": "Debian testing",
+        "recomendada": false,
+        "experimental": true,
+        "descricao": "Para quem gosta de testar novidades. Usa o Debian testing e pode ter erros.",
+        "downloads": [
+          {
+            "arquitetura": "Intel ou AMD de 64 bits",
+            "disponivel": false,
+            "url": "",
+            "tamanho": "",
+            "sha256": "",
+            "arquivo": ""
+          }
+        ]
+      }
+    ],
+    "alternativos": {
+      "torrent": "",
+      "sha256sums": "",
+      "assinatura": "",
+      "versoes_anteriores": ""
+    }
+  },
+  "apps": {
+    "tag": "apps-0.3.1",
+    "itens": [
+      {
+        "id": "painel-controle",
+        "nome": "Painel de Controle",
+        "versao": "0.3.1",
+        "descricao": "Alternativa às Configurações do Sistema do KDE, com categorias, busca e barra de endereço, no estilo do Painel de Controle do Windows 7.",
+        "arquivo": "painel-controle_0.3.1-1_all.deb",
+        "tamanho_bytes": 21612,
+        "sha256": "bbab71755280d2b2d28b9b830398e4e33b6c115b98491fcf3681cf968a0b30aa"
+      },
+      {
+        "id": "temas",
+        "nome": "Temas",
+        "versao": "0.3.1",
+        "descricao": "Galeria de temas, ícones, cores e ponteiros do mouse para o KDE Plasma, no estilo do Personalização do Windows 7.",
+        "arquivo": "temas_0.3.1-1_all.deb",
+        "tamanho_bytes": 18776,
+        "sha256": "cf956694787c570935135a0add44b507270e6f05b9134b88a374bdcaa88e668c"
+      },
+      {
+        "id": "boas-vindas",
+        "nome": "Boas-vindas",
+        "versao": "0.3.1",
+        "descricao": "Janela de primeiros passos: foto de perfil, tema, loja de programas, Painel de Controle e drivers. Substitui o Boas-vindas do KDE.",
+        "arquivo": "boas-vindas_0.3.1-1_all.deb",
+        "tamanho_bytes": 151592,
+        "sha256": "6d3bd7a1322555f61a0ebd142640e42908d1d021cdbae75d733350f7fe8375c5"
+      },
+      {
+        "id": "kloja",
+        "nome": "KLoja",
+        "versao": "1.0.0",
+        "descricao": "Loja de aplicativos simples para o KDE: encontre, instale, atualize e remova programas do sistema.",
+        "arquivo": "kloja_1_0_0_all.deb",
+        "tamanho_bytes": 15504,
+        "sha256": "69a061810b480023634f577262a60367f393fa599941b397050eac0592f6da14"
+      }
+    ]
+  }
+}

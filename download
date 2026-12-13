@@ -1,0 +1,11 @@
+{
+  "nome": "Catther-Doortable",
+  "nome_curto": "Doortable",
+  "slogan": ["Leve.", "Prático.", "Simples.", "Limpo."],
+  "descricao": "Distribuição Linux baseada no Debian, pensada para funcionar bem em computadores simples e ser fácil de usar desde o primeiro dia.",
+  "github": { "org": "Catther", "repo": "doortable" },
+  "dominio": "",
+  "hosts_permitidos": ["github.com", "sourceforge.net", "downloads.sourceforge.net", "archive.org"],
+  "gpg": { "impressao_digital": "", "url_chave": "" },
+  "security_txt_expira": "2027-12-31T00:00:00.000Z"
+}
