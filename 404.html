@@ -1,1 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Catther-Doortable"><rect width="64" height="64" rx="12" fill="#b6ee3a"/><rect x="20" y="11" width="24" height="41" rx="2" fill="#14210a"/><circle cx="39" cy="33" r="2.4" fill="#b6ee3a"/><rect x="11" y="52" width="42" height="3.2" rx="1.6" fill="#14210a"/></svg>
